@@ -1,0 +1,20 @@
+{
+  "name": "pyroscope_otel",
+  "package": "pyroscope-otel",
+  "version": "1.0.0",
+  "title": "مكتبة pyroscope_otel — مكتبة pyroscope للغة APL للغة APL",
+  "description": "مكتبة pyroscope للغة APL. كلمات عربية للغة APL تلف حزمة pyroscope.",
+  "entry": "pyroscope_otel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyroscope-otel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyroscope_otel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyroscope_otel"
+}
