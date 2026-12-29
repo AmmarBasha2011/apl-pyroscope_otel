@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pyroscope_otel للغة APL
 
 مكتبة pyroscope للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyroscope`.
